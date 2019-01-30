@@ -42,5 +42,5 @@ user_token = connected_app.get_user_token()
 
 # API
 
-- [ConnectedApp](/wiki/ConnectedApp)
-- [TokenCache](/wiki/TokenCache)
+- [ConnectedApp](/castlecraft/oauth2_client/wiki/ConnectedApp)
+- [TokenCache](/castlecraft/oauth2_client/wiki/TokenCache)
