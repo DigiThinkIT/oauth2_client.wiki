@@ -2,7 +2,7 @@
 
 ```sh
 # install app in bench
-bench get-app https://github.com/castlecraft/oauth2_client
+bench get-app https://github.com/revant/oauth2_client
 # install app on site
 bench --site <site-name> install-app oauth2_client
 ```
